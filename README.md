@@ -349,3 +349,5 @@ MIT License
 ---
 
 **Decodify – Detect, Decode, and Encode.** 🚀
+
+![Views](https://dynamic-repo-badges.vercel.app/svg/count/7/Repository%20Views/decodify)
